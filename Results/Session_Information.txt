@@ -1,0 +1,29 @@
+R version 4.4.0 (2024-04-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26300)
+
+Matrix products: default
+
+
+locale:
+[1] LC_COLLATE=English_United States.utf8  LC_CTYPE=English_United States.utf8    LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                           LC_TIME=English_United States.utf8    
+
+time zone: Asia/Colombo
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] knitr_1.50    dplyr_1.2.1   corrplot_0.95 olsrr_0.6.1  
+
+loaded via a namespace (and not attached):
+ [1] nortest_1.0-4      gtable_0.3.6       compiler_4.4.0     tidyselect_1.2.1   Rcpp_1.1.1         parallel_4.4.0    
+ [7] gridExtra_2.3      scales_1.4.0       lattice_0.22-6     ggplot2_4.0.3      R6_2.5.1           generics_0.1.3    
+[13] Formula_1.2-5      tibble_3.2.1       car_3.1-5          forecast_9.0.2     timeDate_4041.110  pillar_1.9.0      
+[19] RColorBrewer_1.1-3 rlang_1.2.0        utf8_1.2.4         urca_1.3-4         xfun_0.51          S7_0.2.2          
+[25] cli_3.6.3          withr_3.0.1        magrittr_2.0.3     grid_4.4.0         rstudioapi_0.17.1  lifecycle_1.0.5   
+[31] nlme_3.1-164       fracdiff_1.5-3     vctrs_0.7.3        evaluate_1.0.3     glue_1.7.0         farver_2.1.2      
+[37] zoo_1.8-15         goftest_1.2-3      abind_1.4-8        carData_3.0-5      fansi_1.0.6        colorspace_2.1-1  
+[43] tools_4.4.0        pkgconfig_2.0.3   

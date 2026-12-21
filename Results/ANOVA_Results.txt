@@ -1,0 +1,15 @@
+Analysis of Variance Table
+
+Response: WTI.Price
+                        Df Sum Sq Mean Sq  F value    Pr(>F)    
+OPEC.Production          1  35320   35320 3999.171 < 2.2e-16 ***
+World.Total.Inventory    1  10870   10870 1230.832 < 2.2e-16 ***
+United.Staes.Inventory   1    112     112   12.679 0.0004246 ***
+MPI                      1  58205   58205 6590.422 < 2.2e-16 ***
+USD.Index                1  70404   70404 7971.682 < 2.2e-16 ***
+FEDFUNDS                 1   6471    6471  732.743 < 2.2e-16 ***
+CPI                      1  31283   31283 3542.169 < 2.2e-16 ***
+WTI.Futures              1  43627   43627 4939.860 < 2.2e-16 ***
+Residuals              327   2888       9                       
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

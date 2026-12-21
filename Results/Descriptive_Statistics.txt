@@ -1,0 +1,14 @@
+     Date           OPEC.Production World.Total.Inventory United.Staes.Inventory      MPI           USD.Index     
+ Length:336         Min.   :21.13   Min.   :-16.31000     Min.   :-2.66000       Min.   : 76.02   Min.   : 94.55  
+ Class :character   1st Qu.:26.50   1st Qu.: -0.78500     1st Qu.:-0.40000       1st Qu.: 91.79   1st Qu.:104.49  
+ Mode  :character   Median :27.39   Median :  0.29000     Median :-0.06000       Median : 98.36   Median :115.05  
+                    Mean   :27.36   Mean   :  0.06985     Mean   :-0.01068       Mean   : 95.88   Mean   :113.65  
+                    3rd Qu.:28.62   3rd Qu.:  1.22000     3rd Qu.: 0.41250       3rd Qu.:100.07   3rd Qu.:121.45  
+                    Max.   :30.71   Max.   :  4.91000     Max.   : 2.50000       Max.   :106.44   Max.   :130.75  
+    FEDFUNDS          CPI         WTI.Futures       WTI.Price     
+ Min.   :0.050   Min.   :167.8   Min.   : 11.22   Min.   : 11.35  
+ 1st Qu.:0.160   1st Qu.:194.5   1st Qu.: 33.41   1st Qu.: 33.07  
+ Median :1.595   Median :222.6   Median : 58.95   Median : 58.60  
+ Mean   :2.278   Mean   :228.5   Mean   : 58.98   Mean   : 58.77  
+ 3rd Qu.:4.760   3rd Qu.:254.6   3rd Qu.: 79.74   3rd Qu.: 79.53  
+ Max.   :6.540   Max.   :323.3   Max.   :140.00   Max.   :133.88  

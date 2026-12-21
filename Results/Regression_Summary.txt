@@ -1,0 +1,28 @@
+
+Call:
+lm(formula = WTI.Price ~ OPEC.Production + World.Total.Inventory + 
+    United.Staes.Inventory + MPI + USD.Index + FEDFUNDS + CPI + 
+    WTI.Futures, data = df, na.action = na.exclude)
+
+Residuals:
+   Min     1Q Median     3Q    Max 
+-7.981 -1.626 -0.185  1.540 12.321 
+
+Coefficients:
+                         Estimate Std. Error t value Pr(>|t|)    
+(Intercept)            -3.2123861  3.7887667  -0.848 0.397130    
+OPEC.Production        -0.1756868  0.1305356  -1.346 0.179270    
+World.Total.Inventory  -0.4180753  0.1106058  -3.780 0.000186 ***
+United.Staes.Inventory  0.2358199  0.3036140   0.777 0.437892    
+MPI                     0.0980378  0.0472233   2.076 0.038670 *  
+USD.Index              -0.0120236  0.0314471  -0.382 0.702454    
+FEDFUNDS               -0.0002889  0.0824544  -0.004 0.997206    
+CPI                     0.0035903  0.0075163   0.478 0.633202    
+WTI.Futures             0.9829196  0.0139849  70.284  < 2e-16 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 2.972 on 327 degrees of freedom
+Multiple R-squared:  0.9889,	Adjusted R-squared:  0.9886 
+F-statistic:  3627 on 8 and 327 DF,  p-value: < 2.2e-16
+

@@ -1,0 +1,36 @@
+                                             Best Subsets Regression                                              
+------------------------------------------------------------------------------------------------------------------
+Model Index    Predictors
+------------------------------------------------------------------------------------------------------------------
+     1         WTI.Futures                                                                                         
+     2         World.Total.Inventory WTI.Futures                                                                   
+     3         World.Total.Inventory MPI WTI.Futures                                                               
+     4         OPEC.Production World.Total.Inventory MPI WTI.Futures                                               
+     5         OPEC.Production World.Total.Inventory United.Staes.Inventory MPI WTI.Futures                        
+     6         OPEC.Production World.Total.Inventory United.Staes.Inventory MPI CPI WTI.Futures                    
+     7         OPEC.Production World.Total.Inventory United.Staes.Inventory MPI USD.Index CPI WTI.Futures          
+     8         OPEC.Production World.Total.Inventory United.Staes.Inventory MPI USD.Index FEDFUNDS CPI WTI.Futures 
+------------------------------------------------------------------------------------------------------------------
+
+                                                     Subsets Regression Summary                                                      
+-------------------------------------------------------------------------------------------------------------------------------------
+                       Adj.        Pred                                                                                               
+Model    R-Square    R-Square    R-Square     C(p)         AIC         SBIC         SBC         MSEP        FPE       HSP       APC  
+-------------------------------------------------------------------------------------------------------------------------------------
+  1        0.9881      0.9881      0.9879    17.4852    1704.6734    750.9894    1716.1247    3105.0339    9.2962    0.0278    0.0121 
+  2        0.9886      0.9885      0.9882     4.7829    1692.2324    738.7275    1707.5009    2983.3688    8.9583    0.0267    0.0116 
+  3        0.9887      0.9886      0.9883     2.6040    1690.0120    736.6154    1709.0976    2955.0305    8.8993    0.0266    0.0115 
+  4        0.9888      0.9887      0.9884     1.9658    1689.3200    736.0371    1712.2227    2940.3326    8.8810    0.0265    0.0115 
+  5        0.9888      0.9887      0.9883     3.2449    1690.5806    737.3735    1717.3004    2942.7870    8.9144    0.0266    0.0116 
+  6        0.9889      0.9886      0.9882     5.1479    1692.4810    739.3316    1723.0179    2950.8837    8.9649    0.0268    0.0116 
+  7        0.9889      0.9886      0.9882     7.0000    1694.3291    741.2412    1728.6831    2958.5699    9.0144    0.0269    0.0117 
+  8        0.9889      0.9886      0.9881     9.0000    1696.3291    743.2963    1734.5002    2967.6452    9.0683    0.0271    0.0118 
+-------------------------------------------------------------------------------------------------------------------------------------
+AIC: Akaike Information Criteria 
+ SBIC: Sawa's Bayesian Information Criteria 
+ SBC: Schwarz Bayesian Criteria 
+ MSEP: Estimated error of prediction, assuming multivariate normality 
+ FPE: Final Prediction Error 
+ HSP: Hocking's Sp 
+ APC: Amemiya Prediction Criteria 
+
